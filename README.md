@@ -1,2 +1,2 @@
-# -faith-journey-app
+faith-journey-app
 God
